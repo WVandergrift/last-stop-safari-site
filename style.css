@@ -1,12 +1,13 @@
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(fonts/nunito-800.woff2) format('woff2')}
 :root{color-scheme:dark;--deep:#1c0560;--mid:#3b0f9e;--night:#14043f;--ink:#fff;--soft:#d9cdff;--gold:#ffb63d;--red:#e5383b;
---round:ui-rounded,"SF Pro Rounded","Nunito","Varela Round",system-ui,sans-serif}
+--round:Nunito,ui-rounded,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--deep);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
 img,video{display:block;max-width:100%;height:auto}
 a{color:var(--gold);text-underline-offset:3px}
 a:focus-visible,video:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-h1,h2,h3{font-family:var(--round);line-height:1.1;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:var(--round);font-weight:800;line-height:1.1;margin:0;text-wrap:balance}
 h2{font-size:clamp(28px,4vw,44px)}
 h3{font-size:24px}
 p{margin:0;max-width:66ch}
